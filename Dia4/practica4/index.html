@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de clientes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="resources/fv/ico"/>
+</head>
+<body>
+    <h1>Registro de clientes</h1>
+    <form method="post" action="guardar-cliente">
+        <input type="text" placeholder="Nombre y Apellido" required autofocus><br>
+        <label>Fecha de nacimiento</label>
+        <input type="date"><br>
+        <select>
+            <option>Asunción</option>
+            <option>San Lorenzo</option>
+        </select>
+        <textarea placeholder="Escribe una dirección"></textarea><br>
+        <iframe width="300" height="300" src="https://www.openstreetmap.org/export/embed.html?bbox=-59.2327880859375%2C-26.261399213411458%2C-56.1676025390625%2C-24.89391089802126&amp;layer=mapnik" style="border: 1px solid black"></iframe><br/><small><a href="https://www.openstreetmap.org/?#map=9/-25.580/-57.700">Ver el mapa más grande</a></small>
+        <input type="text" placeholder="Telefono celular"><br>
+        <input type="email" placeholder="Correo electrónico"><br>
+        <label>Género</label><br>
+        <input type="radio" name="genero">Hombre<br>
+        <input type="radio" name="genero">Mujer<br>
+        <input type="radio" name="genero">Sin especificar<br>
+        <button class="btn btn-envio">Enviar</button>
+    </form>
+</body>
+</html>

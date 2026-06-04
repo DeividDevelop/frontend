@@ -1,0 +1,17 @@
+.card{
+    width: auto;
+    height: 80px;
+    transition: 300ms;
+    border-radius:  0xp 50xp 0xp 50xp;
+    box-shadow: 10xp 5xp 10xp rgb(33,34,98);
+}
+
+.card:hover{
+transform:scale(1.2); /*120%*/
+}
+
+body{
+    background-color: rgb(33,34,98);
+    background-image: url("images/switch-gratis-1250x703.jpg.jpg");
+    
+}
