@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/bootstrap.min.css"
+
+  <title>Mi emprendimiento</title>
+</head>
+  <style>
+    body { background-color: rgb(23, 117, 206);}
+    .navbar{background-color: rgb(18, 142, 243);}
+    .btn-primary{background-color: rgb(52, 52, 66);}
+    h1,h2{color: 52, 52, 66;}
+    .card:hover{
+      transform: scale(1.1);
+      transition: 300ms;
+    }
+
+  </style>
+<body>
+  <header id="inicio">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Features</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Pricing</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <section class="container text-center py-5">
+      <h1 class="display-5 fw-bold" style="color:aliceblue">Tienda de instrumentos musicales</h1>
+      <p class="lead" style="color:aliceblue">El volumen de tus sueños, al máximo</p>
+      <a href="#producto" class="btn btn-primary btn-lg">Ver productos</a>
+
+    </section>
+    <section id="galeria" class="container py-5">
+      <h2 class="text-center mb-4" style="color:white">Galeria</h2>
+      <div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/GuitarraElectricaFenderStories.webp" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="images/Guitara electrica Fender Stratocaster.webp" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="images/Guitarra electrica Jackson KellyKexSerieX.webp" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+    </section>
+
+    <section id="producto" class="container py-5">
+      <h2 class="text-center mb-4" style="color:aliceblue">Nuestros productos</h2>
+      <div class="row g-4">
+
+      
+
+        <div class="col-md-4">
+          <div class="card" style="width: 18rem;">
+            <img src="images/Guitarra electrica Jackson KellyKexSerieX.webp" class="card-img-top" id="img1" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Guitarra electrica Jackson KellyKexSerieX</h5>
+              <p class="card-text">Gs 7.600.000</p>
+              <a href="#" class="btn btn-primary">Añadir al carrito</a>
+            </div>
+          </div>
+        </div>
+      
+        <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+            <img src="images/Guitara electrica Fender Stratocaster.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Guitara electrica Fender Stratocaster</h5>
+              <p class="card-text">Gs 9.350.000</p>
+              <a href="#" class="btn btn-primary">Añadir al carrito</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card" style="width: 18rem;">
+            <img src="images/GuitarraElectricaFenderStories.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">GuitarraElectricaFenderStories</h5>
+              <p class="card-text">Gs 8.460.000</p>
+              <a href="#" class="btn btn-primary">Añadir al carrito</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+
+    </section>
+
+    <section id="contacto" class="container py-5">
+      <h2 class="text-center mb-4" style="color:aliceblue">Contactanos</h2>
+
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form>
+            <div class="mb-3">
+              <label for="exampleInputNombre" class="form-label" style="color:aliceblue">Nombre</label>
+              <input type="nombre" class="form-control" id="exampleInputNombre" aria-describedby="nombreHelp">
+            </div>
+            <div class="mb-3">
+              <label for="exampleInputEmail1" class="form-label" style="color:aliceblue">Correo electronico</label>
+              <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+              <div id="emailHelp" class="form-text" style="color:aliceblue">No compartiremos tus datos personales</div>
+            </div>
+            <div class="mb-3">
+              <label for="exampleInputPassword1" class="form-label" style="color:aliceblue">Contraseña</label>
+              <input type="password" class="form-control" id="exampleInputPassword1">
+            </div>
+            <div class="mb-3 form-check">
+              <input type="checkbox" class="form-check-input" id="exampleCheck1">
+              <label class="form-check-label" for="exampleCheck1" style="color:aliceblue">Enviame las ultimas novedades</label>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar</button>
+          </form>
+        </div>
+
+      </div>
+
+    </section>
+
+    <footer class="bg-dark text-light py-4 mt-5">
+      <div class="container text-center">
+          <div class="card">
+              <div class="card-header">
+                Featured
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">Sobre nosotros</h5>
+                <p class="card-text">Somos una tienda especializada en guitarras, bajos, baterías, teclados y accesorios.
+                    Ofrecemos productos de calidad para músicos principiantes y profesionales.</p>
+                <a href="#" class="btn btn-primary">Más información</a>
+              </div>
+            </div> 
+          <p class="mb-0">Sitio desarrollado por: David Barrios</p>
+
+      </div>
+    </footer>
+    
+  </header>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
